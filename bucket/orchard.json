@@ -1,0 +1,39 @@
+{
+    "version": "0.1.4",
+    "description": "macOS Subsystem for Windows and Linux. Runs macOS apps such as Safari, Xcode and Terminal as windows on your desktop.",
+    "homepage": "https://christophervr.github.io/wsm-rs/",
+    "license": "MIT|Apache-2.0",
+    "notes": [
+        "Orchard needs QEMU for Windows. Install it with 'scoop install main/qemu' or 'winget install SoftwareFreedomConservancy.QEMU'.",
+        "Then run 'wsm doctor' to check this PC and 'wsm --install' to set up macOS. Scoop keeps wsm up to date, so 'wsm self install' is not needed.",
+        "Docs: https://christophervr.github.io/wsm-rs/"
+    ],
+    "suggest": {
+        "QEMU": "main/qemu"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ChristopherVR/wsm-rs/releases/download/v0.1.4/orchard-windows-x64.zip",
+            "hash": "4e26321403ed3b76ca1ea9a37041fbe4e8ac2b32839a7a510e4138f3c9553080",
+            "extract_dir": "orchard-windows-x64"
+        }
+    },
+    "bin": [
+        "wsm.exe",
+        "wsmd.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/ChristopherVR/wsm-rs"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ChristopherVR/wsm-rs/releases/download/v$version/orchard-windows-x64.zip",
+                "extract_dir": "orchard-windows-x64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
