@@ -1,5 +1,5 @@
 {
-    "version": "0.1.26",
+    "version": "0.1.27",
     "description": "macOS Subsystem for Windows and Linux. Runs macOS apps such as Safari, Xcode and Terminal as windows on your desktop.",
     "homepage": "https://christophervr.github.io/wsm-rs/",
     "license": "MIT|Apache-2.0",
@@ -13,8 +13,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ChristopherVR/wsm-rs/releases/download/v0.1.26/orchard-windows-x64.zip",
-            "hash": "63c0e585a5db6aee491419eb3a6dafaae73bf371263d2a9cc8fdcb010cf02190",
+            "url": "https://github.com/ChristopherVR/wsm-rs/releases/download/v0.1.27/orchard-windows-x64.zip",
+            "hash": "813d4643f5af87ebfc8085a90069c94dd726e4c07695eaa25ec05f5a3b506cdc",
             "extract_dir": "orchard-windows-x64"
         }
     },
